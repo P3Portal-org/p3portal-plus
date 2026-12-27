@@ -1,6 +1,9 @@
 <!-- p3portal.org -->
 # P3 Portal Plus
 
+> [!NOTE]
+> P3 is currently in active use. Should bugs show up during use, they will be fixed. If you notice a bug, please report it following the [bug reporting guidelines](CONTRIBUTING.md#what-contributions-are-welcome) (GitHub Issues).
+
 Source-Available Repository for the P3 Portal Plus Edition. Use, modification, and redistribution are governed by [`LICENSE-PLUS`](LICENSE-PLUS) — see the legal callout below.
 
 > ## ⚠ LICENSE-PLUS — PROPRIETARY, KEY-REQUIRED
